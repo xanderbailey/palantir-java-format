@@ -1,0 +1,17 @@
+[package]
+name = "palantir-java-format-rs"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "palantir_java_format"
+path = "src/lib.rs"
+
+[[bin]]
+name = "palantir-java-format"
+path = "src/main.rs"
+
+[dependencies]
+tree-sitter = "0.22"
+tree-sitter-java = "0.21"

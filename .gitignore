@@ -59,5 +59,8 @@ __init__.pyc
 node_modules/
 /.profileconfig.json
 
+# Rust
+palantir-java-format-rs/target/
+
 # Gradle JDKs setup
 !gradle/*
